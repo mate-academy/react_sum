@@ -1,6 +1,6 @@
-import React from "react";
-import "./App.scss";
-import "./componets/Sum";
+import React from 'react';
+import './App.scss';
+import './components/Sum/Sum';
 
 export const App = () => (
   <>
