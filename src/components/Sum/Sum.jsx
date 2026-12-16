@@ -1,11 +1,11 @@
-// export const Sum = () => ();
-import React from "react";
+import React from 'react';
 
-const Sum = ({ a, b }) => {
+const Sum = props => {
   return (
     <div>
       <p>
-        Sum of {a} and {b} is {Number(a) + Number(b)}
+        Sum of {props?.a} and {props?.b} is{' '}
+        {Number(props?.a) + Number(props?.b)}
       </p>
     </div>
   );
