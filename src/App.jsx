@@ -1,5 +1,6 @@
 import React from 'react';
 import './App.scss';
+import { Sum } from './components/Sum/Sum';
 
 export const App = () => (
   <>
@@ -10,13 +11,5 @@ export const App = () => (
     <Sum />
   </>
 );
-
-export const Sum = ({ a = 0, b = 0 }) => {
-  return (
-    <p>
-      Sum of {a} and {b} is {a + b}
-    </p>
-  );
-};
 
 export default App;
